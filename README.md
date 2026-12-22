@@ -1,16 +1,8 @@
 # Live Ops Helpdesk
 
-[Open the board](https://live-ops-mahiiv.onrender.com/) · [Watch the dual-window demo](https://github.com/Mahiiv/concurrency/raw/refs/heads/main/Live-Ops-Demo.mp4) · [Health check](https://live-ops-mahiiv.onrender.com/health)
+[Open the board](https://live-ops-mahiiv.onrender.com/) · [Health check](https://live-ops-mahiiv.onrender.com/health)
 
 RapidDispatch support agents can search by ticket, shipment or subject, create a ticket, edit resolution notes, and switch between active and resolved work.
-
-## Try it in two windows
-
-1. Open the board twice. Each tab joins as a separate numbered agent. For named agents open [Alex](https://live-ops-mahiiv.onrender.com/?agent=Alex) and [Sam](https://live-ops-mahiiv.onrender.com/?agent=Sam) in fresh tabs. No login is required for the demo.
-2. Open #105 on the left. Its row turns gray on the right, with the lock holder's name and a disabled Edit button.
-3. Save a note or use Close to discard the draft. The other window can edit immediately. Resolved items move to the Resolved filter.
-4. Open #105 again and close the browser tab itself. Watch Edit become available in the other tab. Abrupt network loss takes longer because the server must detect a missing heartbeat.
-5. Create a new ticket and check the other active board. No refresh is needed.
 
 ## Run locally with Node 24
 
