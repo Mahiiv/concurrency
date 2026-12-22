@@ -33,7 +33,7 @@ function App() {
 
     function join() {
       const id = socket.id
-      socket.timeout(9000).emit('join_dashboard', { name: sessionStorage.agent }, (err, data) => {
+      socket.timeout(9000).emit('join_dashboard', { name: sessionStorage.agent || new URLSearchParams(location.search).get("agent") }, (err, data) => {
         if (id !== socket.id) return
         if (err || data.error) return reconnect()
         setAgent(data.agent)
@@ -57,8 +57,15 @@ function App() {
       delete next[id]
       return next
     }))
+    // End the socket on navigation, even if the browser caches the page.
+    const leave = () => socket.disconnect()
+    const resume = () => socket.connect()
+    window.addEventListener('pagehide', leave)
+    window.addEventListener('pageshow', resume)
     socket.connect()
     return () => {
+      window.removeEventListener('pagehide', leave)
+      window.removeEventListener('pageshow', resume)
       socket.removeAllListeners()
       socket.disconnect()
     }
