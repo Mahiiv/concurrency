@@ -1,6 +1,6 @@
 # Live Ops Helpdesk
 
-[Open the board](https://live-ops-mahiiv.onrender.com/) · [Health check](https://live-ops-mahiiv.onrender.com/health)
+[Open the board](https://live-ops-mahiiv.onrender.com/) · [Watch the dual-window demo](https://github.com/Mahiiv/concurrency/raw/refs/heads/main/Live-Ops-Demo.mp4) · [Health check](https://live-ops-mahiiv.onrender.com/health)
 
 RapidDispatch support agents can search by ticket, shipment or subject, create a ticket, edit resolution notes, and switch between active and resolved work.
 
